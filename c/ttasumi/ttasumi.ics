@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:따스미 모자뜨기
+BEGIN:VEVENT
+UID:ttasumi-close-20270119@knitting.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:접수 마감: 따스미 모자뜨기
+DESCRIPTION:https://www.gangnam.go.kr/office/herstory/board/herstory_bbs1
+ /18572/view.do?mid=herstory_notice\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

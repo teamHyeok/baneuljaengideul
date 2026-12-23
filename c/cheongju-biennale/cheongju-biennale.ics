@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:청주공예비엔날레
+BEGIN:VEVENT
+UID:cheongju-biennale-day-20270902@knitting.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20271101
+SUMMARY:청주공예비엔날레
+DESCRIPTION:https://iam.pl/en/press/poland-be-guest-honour-cheongju-craft
+ -biennale-2027-adam-mickiewicz-institute-and-cheongju\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

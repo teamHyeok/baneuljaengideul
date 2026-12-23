@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:마곡 핸드아티코리아 부스
+BEGIN:VEVENT
+UID:booth-magok-close-20270129@knitting.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:접수 마감: 마곡 핸드아티코리아 부스 (할인 신청
+ )
+DESCRIPTION:https://handarty.co.kr/coex/participating_magok/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

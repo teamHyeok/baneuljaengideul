@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:청주국제공예공모전
+BEGIN:VEVENT
+UID:cheongju-contest-open-20270326@knitting.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:접수 시작: 청주국제공예공모전
+DESCRIPTION:https://www.theteams.kr/activities/page/338658/lc\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheongju-contest-close-20270505@knitting.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:접수 마감: 청주국제공예공모전
+DESCRIPTION:https://www.theteams.kr/activities/page/338658/lc\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
