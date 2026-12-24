@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:바늘쟁이들 모집
+BEGIN:VEVENT
+UID:ttasumi-close-20270119@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:접수 마감: 따스미 모자뜨기
+DESCRIPTION:https://www.gangnam.go.kr/office/herstory/board/herstory_bbs1
+ /18572/view.do?mid=herstory_notice\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:booth-magok-close-20270129@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:접수 마감: 마곡 핸드아티코리아 부스 (할인 신청
+ )
+DESCRIPTION:https://handarty.co.kr/coex/participating_magok/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheongju-contest-open-20270326@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:접수 시작: 청주국제공예공모전
+DESCRIPTION:https://www.theteams.kr/activities/page/338658/lc\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheongju-contest-close-20270505@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:접수 마감: 청주국제공예공모전
+DESCRIPTION:https://www.theteams.kr/activities/page/338658/lc\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:booth-busan-close-20270521@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:접수 마감: K-핸드메이드페어 부산 부스
+DESCRIPTION:https://busanhandmadefair.com/busan/page/21\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

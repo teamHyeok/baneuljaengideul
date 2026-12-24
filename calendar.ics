@@ -156,4 +156,14 @@ DESCRIPTION:https://www.shetlandwoolweek.com/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:knit-stitch-day-20271007@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:니트 앤드 스티치 런던
+DESCRIPTION:https://www.knitandstitchshow.co.uk/london/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
