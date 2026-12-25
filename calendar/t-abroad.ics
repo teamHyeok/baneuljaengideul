@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:바늘쟁이들 해외 뜨개 축제 일정
+BEGIN:VEVENT
+UID:vk-live-day-20270114@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:보그 니팅 라이브 뉴욕
+DESCRIPTION:https://www.vogueknittinglive.com/home\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:woolly-good-day-20270402@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270404
+SUMMARY:울리 굿 개더링
+DESCRIPTION:https://www.woollygood.co.uk/the-woolly-good-gathering\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hh-cologne-day-20270402@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:h+h 쾰른
+DESCRIPTION:https://www.hh-cologne.com\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-hobby-show-day-20270903@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+SUMMARY:일본 호비쇼
+DESCRIPTION:https://japanhobbyshow.jp/\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shetland-day-20270925@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20271004
+SUMMARY:셰틀랜드 울 위크
+DESCRIPTION:https://www.shetlandwoolweek.com/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knit-stitch-day-20271007@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:니트 앤드 스티치 런던
+DESCRIPTION:https://www.knitandstitchshow.co.uk/london/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

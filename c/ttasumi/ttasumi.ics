@@ -13,5 +13,10 @@ DESCRIPTION:https://www.gangnam.go.kr/office/herstory/board/herstory_bbs1
  /18572/view.do?mid=herstory_notice\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 따스미 모자뜨기
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

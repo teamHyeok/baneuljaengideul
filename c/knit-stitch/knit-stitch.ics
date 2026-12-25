@@ -12,5 +12,10 @@ SUMMARY:니트 앤드 스티치 런던
 DESCRIPTION:https://www.knitandstitchshow.co.uk/london/\n날짜는 바뀔
   수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:니트 앤드 스티치 런던
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
