@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:마곡 핸드아티코리아
 DESCRIPTION:https://handarty.co.kr/coex/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://baneuljaengid
+ eul.com/c/handarty-magok/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:마곡 핸드아티코리아
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:마곡 핸드아티코리아

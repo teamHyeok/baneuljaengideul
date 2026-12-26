@@ -11,8 +11,15 @@ DTEND;VALUE=DATE:20270130
 SUMMARY:접수 마감: 마곡 핸드아티코리아 부스 (할인 신청
  )
 DESCRIPTION:https://handarty.co.kr/coex/participating_magok/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://baneuljaengideul.com/c/booth-magok/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 마곡 핸드아티코리아 부스 (할인 
+ 신청)
+TRIGGER:-P13DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 마곡 핸드아티코리아 부스 (할인 

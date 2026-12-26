@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20271004
 SUMMARY:셰틀랜드 울 위크
 DESCRIPTION:https://www.shetlandwoolweek.com/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://baneul
+ jaengideul.com/c/shetland/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:셰틀랜드 울 위크
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:셰틀랜드 울 위크

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:대한민국공예품대전 서울 예선
+BEGIN:VEVENT
+UID:crafts-seoul-look-2027@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:공예품대전 서울 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.1에 접수를 시작했어요.\nhttps
+ ://crafts.or.kr/\n정리한 쪽: https://baneuljaengideul.com/c/crafts-s
+ eoul/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:공예품대전 서울 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

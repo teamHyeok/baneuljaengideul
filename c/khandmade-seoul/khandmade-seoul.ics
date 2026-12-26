@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:K-핸드메이드페어 서울
+BEGIN:VEVENT
+UID:khandmade-seoul-look-2027@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:핸드메이드 서울 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.12.17에 열렸어요.\nhttps://k-handma
+ de.com/seoul\n정리한 쪽: https://baneuljaengideul.com/c/khandmade-se
+ oul/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:핸드메이드 서울 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

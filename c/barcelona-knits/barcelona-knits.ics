@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:바르셀로나 니츠
+BEGIN:VEVENT
+UID:barcelona-knits-look-2027@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:바르셀로나 니츠 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.11.14에 열렸어요.\nhttps://www.barc
+ elonaknits.com\n정리한 쪽: https://baneuljaengideul.com/c/barcelona-
+ knits/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:바르셀로나 니츠 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

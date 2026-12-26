@@ -11,8 +11,14 @@ DTEND;VALUE=DATE:20271101
 SUMMARY:청주공예비엔날레
 DESCRIPTION:https://iam.pl/en/press/poland-be-guest-honour-cheongju-craft
  -biennale-2027-adam-mickiewicz-institute-and-cheongju\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /baneuljaengideul.com/c/cheongju-biennale/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:청주공예비엔날레
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:청주공예비엔날레

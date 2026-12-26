@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:K-핸드메이드페어 서울 부스
+BEGIN:VEVENT
+UID:booth-seoul-look-2027@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:핸드메이드 서울 부스 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.16에 접수를 마감했어요.\nhtt
+ ps://k-handmade.com/seoul/page/21\n정리한 쪽: https://baneuljaengide
+ ul.com/c/booth-seoul/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:핸드메이드 서울 부스 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

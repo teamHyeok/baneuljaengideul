@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:접수 시작: 청주국제공예공모전
 DESCRIPTION:https://www.theteams.kr/activities/page/338658/lc\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://baneuljaengideul.com/c/cheongju-contest/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,8 +26,14 @@ DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:접수 마감: 청주국제공예공모전
 DESCRIPTION:https://www.theteams.kr/activities/page/338658/lc\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://baneuljaengideul.com/c/cheongju-contest/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 청주국제공예공모전
+TRIGGER:-P13DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 청주국제공예공모전

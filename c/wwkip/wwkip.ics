@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:세계 공공장소 뜨개의 날
 DESCRIPTION:https://www.knitpro.eu/en/blog/world-knit-in-public-day-2026\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://baneuljaengideul.com/c/wwkip/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:세계 공공장소 뜨개의 날
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:세계 공공장소 뜨개의 날

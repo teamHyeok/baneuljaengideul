@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270726
 SUMMARY:K-핸드메이드페어 부산
 DESCRIPTION:https://busanhandmadefair.com/busan\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://baneul
+ jaengideul.com/c/khandmade-busan/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:K-핸드메이드페어 부산
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:K-핸드메이드페어 부산

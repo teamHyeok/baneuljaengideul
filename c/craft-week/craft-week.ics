@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:공예주간
+BEGIN:VEVENT
+UID:craft-week-look-2027@knitting.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:공예주간 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.6.19에 열렸어요.\nhttps://www.kcdf.
+ or.kr/cms/content/view/222\n정리한 쪽: https://baneuljaengideul.com/
+ c/craft-week/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:공예주간 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
